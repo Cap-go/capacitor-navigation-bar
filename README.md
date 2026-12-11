@@ -1,8 +1,10 @@
 # Capacitor Navigation Bar Plugin: Android Navigation Bar Color
 
+<a id="capacitor-navigation-bar"></a>
+
 Control the Android navigation bar from your Capacitor app: set its color and button style, make it transparent, or hide it for immersive screens.
 
-`@capgo/capacitor-navigation-bar` is a Capacitor plugin for Android, usable in Ionic and plain Capacitor apps. On iOS the calls are rejected, and on web they are only logged.
+`@capgo/capacitor-navigation-bar` is a Capacitor plugin for Android, usable in Ionic and plain Capacitor apps. On iOS, `hide()`, `show()`, `setNavigationBarColor()` and `getNavigationBarColor()` reject. On web they log a message instead, and `getNavigationBarColor()` returns a default value. `getPluginVersion()` works on every platform.
 
 <a href="https://capgo.app/?ref=plugin_navigation_bar"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-navigation-bar" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
