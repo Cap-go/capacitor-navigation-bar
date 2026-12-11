@@ -1,13 +1,15 @@
-# capacitor-navigation-bar
+# Capacitor Navigation Bar Plugin: Android Navigation Bar Color
 
 Control the Android navigation bar from your Capacitor app: set its color and button style, make it transparent, or hide it for immersive screens.
+
+`@capgo/capacitor-navigation-bar` is a Capacitor plugin for Android, usable in Ionic and plain Capacitor apps. On iOS the calls are rejected, and on web they are only logged.
 
 <a href="https://capgo.app/?ref=plugin_navigation_bar"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-navigation-bar" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
 <div align="center">
   <p><b>Capgo</b>: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click.</p>
   <h2><a href="https://capgo.app/register/?ref=plugin_navigation_bar">➡️ Get started for free</a></h2>
-  <p>14-day unlimited free trial. No credit card required</p>
+  <p>14-day free trial. No credit card required</p>
 </div>
 
 > 🤖 **Building with an AI coding agent?** Install [Capgo skills](https://capgo.app/skills/?ref=plugin_navigation_bar) so Claude Code, Codex, Cursor, Copilot, or Gemini CLI know how to install and use `@capgo/capacitor-navigation-bar` in your Capacitor app: `npx skills add Cap-go/capgo-skills`. Then ask your agent: *"Add @capgo/capacitor-navigation-bar to my Capacitor app and wire it up."* [Agent setup guides](https://capgo.app/agents/?ref=plugin_navigation_bar) · [Hosted MCP](https://capgo.app/docs/ai/mcp/?ref=plugin_navigation_bar)
@@ -38,9 +40,11 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/navigation-bar/
+Read the full [Capacitor Navigation Bar plugin documentation](https://capgo.app/docs/plugins/navigation-bar/) on the Capgo docs, or start with the [Capacitor Navigation Bar getting started guide](https://capgo.app/docs/plugins/navigation-bar/getting-started/).
 
-## Compatibility
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -52,20 +56,9 @@ The most complete doc is available here: https://capgo.app/docs/plugins/navigati
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+<a id="install"></a>
 
-v9 of `@capgo/capacitor-navigation-bar` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
-
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-navigation-bar@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+## Install the Capacitor Navigation Bar plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -90,7 +83,9 @@ npx cap sync
 
 - `example-app`: Interactive showcase that exercises all plugin options (color presets, custom hex, dark buttons, state reading).
 
-## Configuration
+<a id="configuration"></a>
+
+## Set navigation bar defaults in capacitor.config
 
 You can apply navigation bar defaults when the native plugin loads:
 
@@ -112,7 +107,22 @@ export default config;
 
 `style` accepts `LIGHT`, `DARK`, or `DEFAULT`. Use `LIGHT` for dark buttons, `DARK` for light buttons, and `DEFAULT` to follow the current device appearance.
 
-## API
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-navigation-bar` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-navigation-bar@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
+<a id="api"></a>
+
+## Capacitor Navigation Bar plugin API
 
 <docgen-index>
 
