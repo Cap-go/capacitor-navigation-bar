@@ -114,6 +114,21 @@ export default config;
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-edge-to-edge`](https://github.com/Cap-go/capacitor-edge-to-edge) ([docs](https://capgo.app/docs/plugins/edge-to-edge/)) — Need more than Android navigation bar background color and light/dark button styling? `@capgo/capacitor-edge-to-edge` includes this plus Full Android 15/16 edge-to-edge enable/disable, safe-area insets + CSS variables, WebView margin management, status bar styling, and cross-platform iOS support.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-home-indicator`](https://github.com/Cap-go/capacitor-home-indicator) ([docs](https://capgo.app/docs/plugins/home-indicator/)) — Hide/show the bottom system bar on Android with `capacitor-navigation-bar` and on iOS with `capacitor-home-indicator`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`hide()`](#hide)
