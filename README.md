@@ -124,7 +124,6 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 ### Complementary Capgo plugins
 
 - [`@capgo/capacitor-home-indicator`](https://github.com/Cap-go/capacitor-home-indicator) ([docs](https://capgo.app/docs/plugins/home-indicator/)) — Hide/show the bottom system bar on Android with `capacitor-navigation-bar` and on iOS with `capacitor-home-indicator`.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
