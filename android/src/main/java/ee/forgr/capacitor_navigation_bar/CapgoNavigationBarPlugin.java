@@ -26,7 +26,7 @@ public class CapgoNavigationBarPlugin extends Plugin {
     private static final String TAG = "NavigationBar";
     private static final String TRANSPARENT = "transparent";
 
-    private final String pluginVersion = "9.0.0";
+    private final String pluginVersion = "9.0.1";
 
     @Override
     public void load() {
