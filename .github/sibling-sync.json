@@ -1,0 +1,20 @@
+{
+  "selfRepo": "Cap-go/capacitor-navigation-bar",
+  "selfPlugin": "@capgo/capacitor-navigation-bar",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-edge-to-edge",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-edge-to-edge",
+      "role": "subset",
+      "sharedScope": [
+        "Android navigation bar color and icon contrast styling"
+      ],
+      "outOfScope": [
+        "Android 15/16 WindowInsetsCompat edge-to-edge enforcement, safe-area inset measurement, CSS variables, status bar styling, iOS support"
+      ],
+      "lastReviewedPeerSha": "49e348dde7fb9cbf6896aca6c5cc281214deabf8",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}
